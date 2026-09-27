@@ -46,8 +46,8 @@ initial_projects = [
         "name": "Vagus Visualization",
         "cursor": "https://cursor.com/agents",
         "github": "https://github.com/scottmmorrissey-stack/vagusvisualization",
-        "vercel_dash": "https://vercel.com/scottmmorrissey-stacks-projects/visualization",
-        "vercel_test": "https://visualization-lemon-xi.vercel.app/code.html",
+        "vercel_dash": "https://vercel.com/scottmmorrissey-stacks-projects/vagusvisualization",
+        "vercel_test": "https://vagusvisualization.vercel.app/",
         "gcp": "https://console.firebase.google.com/",
         "slack": "slack://open"
     },
@@ -63,9 +63,9 @@ initial_projects = [
     {
         "name": "GP Companion",
         "cursor": "https://cursor.com/agents",
-        "github": "",
-        "vercel_dash": "",
-        "vercel_test": "",
+        "github": "https://github.com/scottmmorrissey-stack/gpcompanion",
+        "vercel_dash": "https://vercel.com/scottmmorrissey-stacks-projects/gpcompanion",
+        "vercel_test": "https://gpcompanion.vercel.app/",
         "gcp": "https://console.firebase.google.com/",
         "slack": "slack://open"
     }
